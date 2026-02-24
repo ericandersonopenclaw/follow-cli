@@ -1,0 +1,1 @@
+{"name": "follow-cli", "version": "0.1.0", "description": "CLI to follow URL redirects", "bin": {"follow": "./follow.js"}, "main": "follow.js", "scripts": {"start": "node follow.js"}, "keywords": ["follow", "redirect", "url", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
